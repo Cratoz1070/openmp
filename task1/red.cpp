@@ -1,4 +1,5 @@
 #include <cstdlib>
+#include <sstream>
 #include <fstream>
 #include <vector>
 #include <omp.h>
@@ -11,15 +12,21 @@ int main(int argc, char* argv[]) {
     }
 
     ifstream f(argv[1]);
-    int n;
+    int n = 0;
     f >> n;
+    if (!f || n <= 0) return 1;
     vector<int> a(n);
 
     for (int i = 0; i < n; i++) {
         f >> a[i];
     }
 
-    int p = atoi(argv[3]); // преобразование в int
+    if (!f) return 1;
+
+    istringstream threads(argv[3]);
+    int p = 0;
+    char extra;
+    if (!(threads >> p) || p <= 0 || (threads >> extra)) return 1;
     int mx = a[0];
     int k = 0;
     double start = omp_get_wtime();
@@ -44,5 +51,5 @@ int main(int argc, char* argv[]) {
     ofstream out(argv[2]);
     out << mx << endl << t << endl;
 
-    return 0;
+    return out ? 0 : 1;
 }

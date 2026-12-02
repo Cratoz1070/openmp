@@ -10,13 +10,16 @@ int main(int argc, char* argv[]) {
     }
 
     ifstream f(argv[1]);
-    int n;
+    int n = 0;
     f >> n;
+    if (!f || n <= 0) return 1;
     vector<int> a(n);
 
     for (int i = 0; i < n; i++) {
         f >> a[i];
     }
+
+    if (!f) return 1;
 
     int mx = a[0];
     int k = 0;
@@ -39,5 +42,5 @@ int main(int argc, char* argv[]) {
     ofstream out(argv[2]);
     out << mx << endl << t << endl;
 
-    return 0;
+    return out ? 0 : 1;
 }

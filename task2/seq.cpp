@@ -10,8 +10,9 @@ int main(int argc, char* argv[]) {
     }
 
     ifstream f(argv[1]);
-    int n;
+    int n = 0;
     f >> n;
+    if (!f || n <= 0) return 1;
     vector<int> a(n);
     vector<int> b(n);
 
@@ -21,6 +22,8 @@ int main(int argc, char* argv[]) {
     for (int i = 0; i < n; i++) {
         f >> b[i];
     }
+
+    if (!f) return 1;
 
     long long sum = 0;
     int k = 0;
@@ -43,5 +46,5 @@ int main(int argc, char* argv[]) {
     ofstream out(argv[2]);
     out << sum << endl << t << endl;
 
-    return 0;
+    return out ? 0 : 1;
 }

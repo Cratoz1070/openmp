@@ -11,7 +11,7 @@ void read(string name, int& result, double& t) {
     ifstream f(name);
     f >> result >> t;
 
-    if (!f) {
+    if (!f || t <= 0) {
         cerr << "Ошибка чтения " << name << endl;
         exit(1);
     }
@@ -21,20 +21,24 @@ int main() {
     SetConsoleCP(CP_UTF8);
     SetConsoleOutputCP(CP_UTF8);
 
-    int n;
-    int p;
+    int n = 0;
+    int p = 0;
 
     cout << "Размер матрицы: ";
     cin >> n;
     cout << "Количество потоков: ";
     cin >> p;
 
-    if (n <= 0 || p <= 0) {
+    if (!cin || n <= 0 || p <= 0) {
         cerr << "Введите положительные числа" << endl;
         return 1;
     }
 
     ofstream f("data.txt");
+    if (!f) {
+        cerr << "Не удалось создать data.txt" << endl;
+        return 1;
+    }
     f << n << endl;
 
     srand(time(nullptr));
@@ -42,6 +46,10 @@ int main() {
         f << rand() % 10000 << ' ';
     }
     f.close();
+    if (!f) {
+        cerr << "Ошибка записи data.txt" << endl;
+        return 1;
+    }
 
     int c1 = system(".\\seq.exe data.txt seq.txt");
     int c2 = system((".\\red.exe data.txt red.txt " + to_string(p)).c_str());

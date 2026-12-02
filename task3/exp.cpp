@@ -11,7 +11,7 @@ void read(string name, double& result, double& t) {
     ifstream f(name);
     f >> result >> t;
 
-    if (!f) {
+    if (!f || t <= 0) {
         cerr << "Ошибка чтения " << name << endl;
         exit(1);
     }
@@ -25,15 +25,18 @@ int main() {
     int threads[] = {1, 2, 4, 6, 12, 24};
 
     ofstream csv("results.csv");
+    if (!csv) return 1;
     csv << "size,threads,seq_time,red_time,red_speedup,nored_time,nored_speedup" << endl;
 
     for (int n : sizes) {
         cout << "Прямоугольники: " << n << endl;
 
         ofstream data("data.txt");
+        if (!data) return 1;
         data << n << endl;
         data << 0.0 << ' ' << 1.0 << endl;
         data.close();
+        if (!data) return 1;
 
         if (system(".\\seq.exe data.txt seq.txt") != 0) {
             return 1;

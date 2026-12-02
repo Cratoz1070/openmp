@@ -11,8 +11,9 @@ int main(int argc, char* argv[]) {
     }
 
     ifstream f(argv[1]);
-    int n;
+    int n = 0;
     f >> n;
+    if (!f || n <= 0) return 1;
     vector<vector<int>> a(n, vector<int>(n));
 
     for (int i = 0; i < n; i++) {
@@ -20,6 +21,8 @@ int main(int argc, char* argv[]) {
             f >> a[i][j];
         }
     }
+
+    if (!f) return 1;
 
     int result = INT_MIN;
     int k = 0;
@@ -50,5 +53,5 @@ int main(int argc, char* argv[]) {
     ofstream out(argv[2]);
     out << result << endl << t << endl;
 
-    return 0;
+    return out ? 0 : 1;
 }

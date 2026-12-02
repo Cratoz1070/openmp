@@ -1,4 +1,6 @@
 #include <cstdlib>
+#include <sstream>
+#include <cmath>
 #include <fstream>
 #include <omp.h>
 
@@ -10,11 +12,15 @@ int main(int argc, char* argv[]) {
     }
 
     ifstream f(argv[1]);
-    int n;
-    double a, b;
+    int n = 0;
+    double a = 0, b = 0;
     f >> n >> a >> b;
+    if (!f || n <= 0 || !isfinite(a) || !isfinite(b) || !isfinite(b - a)) return 1;
 
-    int p = atoi(argv[3]);
+    istringstream threads(argv[3]);
+    int p = 0;
+    char extra;
+    if (!(threads >> p) || p <= 0 || (threads >> extra)) return 1;
     double h = (b - a) / n;
     double sum = 0;
     double result = 0;
@@ -44,5 +50,5 @@ int main(int argc, char* argv[]) {
     out.precision(15);
     out << result << endl << t << endl;
 
-    return 0;
+    return out ? 0 : 1;
 }
