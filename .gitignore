@@ -10,6 +10,9 @@ data.txt
 seq.txt
 red.txt
 nored.txt
+atomic.txt
+critical.txt
+lock.txt
 
 # Временные папки и файлы редакторов
 tmp/

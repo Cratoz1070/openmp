@@ -460,6 +460,74 @@
             "problemMatcher": []
         },
         {
+            "label": "Build Task7 launcher",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","task7.cpp","-o","task7.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task7 seq",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task7 red",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","red.cpp","-o","red.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task7 atomic",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","atomic.cpp","-o","atomic.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task7 critical",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","critical.cpp","-o","critical.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task7 lock",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","lock.cpp","-o","lock.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task7 exp",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task7"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build all Task7 programs",
+            "dependsOn": ["Build Task7 launcher", "Build Task7 seq", "Build Task7 red", "Build Task7 atomic", "Build Task7 critical", "Build Task7 lock"],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Task7 experiment",
+            "dependsOn": ["Build Task7 exp", "Build Task7 seq", "Build Task7 red", "Build Task7 atomic", "Build Task7 critical", "Build Task7 lock"],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
             "type": "cppbuild",
             "label": "C/C++: g++.exe build active file",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
