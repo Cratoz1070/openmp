@@ -528,6 +528,50 @@
             "problemMatcher": []
         },
         {
+            "label": "Build Task8 launcher",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","task8.cpp","-o","task8.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task8"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task8 seq",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task8"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task8 sections",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","sections.cpp","-o","sections.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task8"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task8 exp",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task8"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build all Task8 programs",
+            "dependsOn": ["Build Task8 launcher", "Build Task8 seq", "Build Task8 sections"],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Task8 experiment",
+            "dependsOn": ["Build Task8 exp", "Build Task8 seq", "Build Task8 sections"],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
             "type": "cppbuild",
             "label": "C/C++: g++.exe build active file",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",

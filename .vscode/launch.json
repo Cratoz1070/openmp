@@ -110,6 +110,24 @@
             "cwd": "${workspaceFolder}\\task7",
             "preLaunchTask": "Build Task7 experiment",
             "internalConsoleOptions": "neverOpen"
+        },
+        {
+            "name": "Запустить задание 8 во встроенном терминале",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "${workspaceFolder}\\task8\\task8.exe",
+            "cwd": "${workspaceFolder}\\task8",
+            "preLaunchTask": "Build all Task8 programs",
+            "internalConsoleOptions": "neverOpen"
+        },
+        {
+            "name": "Запустить эксперименты задания 8",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "${workspaceFolder}\\task8\\exp.exe",
+            "cwd": "${workspaceFolder}\\task8",
+            "preLaunchTask": "Build Task8 experiment",
+            "internalConsoleOptions": "neverOpen"
         }
     ]
 }

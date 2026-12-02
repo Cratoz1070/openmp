@@ -13,6 +13,7 @@ nored.txt
 atomic.txt
 critical.txt
 lock.txt
+sections.txt
 
 # Временные папки и файлы редакторов
 tmp/
