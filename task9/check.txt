@@ -1,0 +1,4 @@
+g++ 15.2.0
+_OPENMP 201511
+Logical processors 12
+Outer 2, inner 2, active levels 2

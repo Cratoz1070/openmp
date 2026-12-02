@@ -572,6 +572,66 @@
             "problemMatcher": []
         },
         {
+            "label": "Build Task9 launcher",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","task9.cpp","-o","task9.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task9"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task9 seq",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task9"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task9 par",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","par.cpp","-o","par.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task9"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task9 nested",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","nested.cpp","-o","nested.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task9"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task9 check",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","check.cpp","-o","check.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task9"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build Task9 exp",
+            "type": "process",
+            "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
+            "options": {"cwd": "${workspaceFolder}\\task9"},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build all Task9 programs",
+            "dependsOn": ["Build Task9 launcher", "Build Task9 seq", "Build Task9 par", "Build Task9 nested", "Build Task9 check"],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Task9 experiment",
+            "dependsOn": ["Build Task9 exp", "Build Task9 seq", "Build Task9 par", "Build Task9 nested", "Build Task9 check"],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        },
+        {
             "type": "cppbuild",
             "label": "C/C++: g++.exe build active file",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
