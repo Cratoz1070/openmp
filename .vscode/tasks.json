@@ -33,7 +33,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -54,7 +54,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -76,7 +76,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -98,7 +98,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -120,7 +120,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -163,7 +163,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -184,7 +184,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -206,7 +206,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -228,7 +228,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
@@ -250,7 +250,7 @@
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
-                "-O2",
+                "-O0",
                 "-g",
                 "-Wall",
                 "-Wextra",
