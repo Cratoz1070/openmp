@@ -10,11 +10,6 @@ using namespace std;
 void read(string name, double& result, double& t) {
     ifstream f(name);
     f >> result >> t;
-
-    if (!f || t <= 0) {
-        cerr << "Ошибка чтения " << name << endl;
-        exit(1);
-    }
 }
 
 int main() {
@@ -29,23 +24,10 @@ int main() {
     cout << "Количество потоков: ";
     cin >> p;
 
-    if (!cin || n <= 0 || p <= 0) {
-        cerr << "Введите положительные числа" << endl;
-        return 1;
-    }
-
     ofstream f("data.txt");
-    if (!f) {
-        cerr << "Не удалось создать data.txt" << endl;
-        return 1;
-    }
     f << n << endl;
     f << 0.0 << ' ' << 1.0 << endl;
     f.close();
-    if (!f) {
-        cerr << "Ошибка записи data.txt" << endl;
-        return 1;
-    }
 
     int c1 = system(".\\seq.exe data.txt seq.txt");
     int c2 = system((".\\red.exe data.txt red.txt " + to_string(p)).c_str());

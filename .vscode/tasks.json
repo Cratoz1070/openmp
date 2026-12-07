@@ -291,7 +291,7 @@
             "label": "Build Task3 launcher",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "task3.cpp", "-o", "task3.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "task3.cpp", "-o", "task3.exe"],
             "options": {"cwd": "${workspaceFolder}\\task3"},
             "problemMatcher": ["$gcc"]
         },
@@ -299,7 +299,7 @@
             "label": "Build Task3 seq",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "-fopenmp", "seq.cpp", "-o", "seq.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "-fopenmp", "seq.cpp", "-o", "seq.exe"],
             "options": {"cwd": "${workspaceFolder}\\task3"},
             "problemMatcher": ["$gcc"]
         },
@@ -307,7 +307,7 @@
             "label": "Build Task3 red",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "-fopenmp", "red.cpp", "-o", "red.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "-fopenmp", "red.cpp", "-o", "red.exe"],
             "options": {"cwd": "${workspaceFolder}\\task3"},
             "problemMatcher": ["$gcc"]
         },
@@ -315,7 +315,7 @@
             "label": "Build Task3 nored",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "-fopenmp", "nored.cpp", "-o", "nored.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "-fopenmp", "nored.cpp", "-o", "nored.exe"],
             "options": {"cwd": "${workspaceFolder}\\task3"},
             "problemMatcher": ["$gcc"]
         },
@@ -323,7 +323,7 @@
             "label": "Build Task3 exp",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "exp.cpp", "-o", "exp.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "exp.cpp", "-o", "exp.exe"],
             "options": {"cwd": "${workspaceFolder}\\task3"},
             "problemMatcher": ["$gcc"]
         },
@@ -343,7 +343,7 @@
             "label": "Build Task4 launcher",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "task4.cpp", "-o", "task4.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "task4.cpp", "-o", "task4.exe"],
             "options": {"cwd": "${workspaceFolder}\\task4"},
             "problemMatcher": ["$gcc"]
         },
@@ -351,7 +351,7 @@
             "label": "Build Task4 seq",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "-fopenmp", "seq.cpp", "-o", "seq.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "-fopenmp", "seq.cpp", "-o", "seq.exe"],
             "options": {"cwd": "${workspaceFolder}\\task4"},
             "problemMatcher": ["$gcc"]
         },
@@ -359,7 +359,7 @@
             "label": "Build Task4 red",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "-fopenmp", "red.cpp", "-o", "red.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "-fopenmp", "red.cpp", "-o", "red.exe"],
             "options": {"cwd": "${workspaceFolder}\\task4"},
             "problemMatcher": ["$gcc"]
         },
@@ -367,7 +367,7 @@
             "label": "Build Task4 nored",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "-fopenmp", "nored.cpp", "-o", "nored.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "-fopenmp", "nored.cpp", "-o", "nored.exe"],
             "options": {"cwd": "${workspaceFolder}\\task4"},
             "problemMatcher": ["$gcc"]
         },
@@ -375,7 +375,7 @@
             "label": "Build Task4 exp",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17", "-O2", "-g", "-Wall", "-Wextra", "exp.cpp", "-o", "exp.exe"],
+            "args": ["-std=c++17", "-O0", "-g", "-Wall", "-Wextra", "exp.cpp", "-o", "exp.exe"],
             "options": {"cwd": "${workspaceFolder}\\task4"},
             "problemMatcher": ["$gcc"]
         },

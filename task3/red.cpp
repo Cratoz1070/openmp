@@ -1,21 +1,14 @@
-#include <cstdlib>
 #include <sstream>
-#include <cmath>
 #include <fstream>
 #include <omp.h>
 
 using namespace std;
 
 int main(int argc, char* argv[]) {
-    if (argc < 4) {
-        return 1;
-    }
-
     ifstream f(argv[1]);
     int n = 0;
     double a = 0, b = 0;
     f >> n >> a >> b;
-    if (!f || n <= 0 || !isfinite(a) || !isfinite(b) || !isfinite(b - a)) return 1;
 
     istringstream threads(argv[3]);
     int p = 0;
@@ -27,7 +20,6 @@ int main(int argc, char* argv[]) {
     int k = 0;
     double start = omp_get_wtime();
     double elapsed;
-    volatile double check = 0;
 
     do {
         sum = 0;
@@ -39,16 +31,14 @@ int main(int argc, char* argv[]) {
         }
 
         result = sum * h;
-        check = result;
         k++;
         elapsed = omp_get_wtime() - start;
     } while (elapsed < 0.05);
 
-    (void)check;
     double t = elapsed / k;
     ofstream out(argv[2]);
     out.precision(15);
     out << result << endl << t << endl;
 
-    return out ? 0 : 1;
+    return 0;
 }
