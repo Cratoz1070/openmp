@@ -1,4 +1,3 @@
-#include <climits>
 #include <cstdlib>
 #include <fstream>
 #include <iostream>
@@ -10,10 +9,6 @@ using namespace std;
 void read(string name, int& result, double& t) {
     ifstream f(name);
     f >> result >> t;
-    if (!f || t <= 0) {
-        cerr << "Ошибка чтения " << name << endl;
-        exit(1);
-    }
 }
 
 int main() {
@@ -31,7 +26,6 @@ int main() {
     cin >> p;
     cout << "Внутренние потоки: ";
     cin >> q;
-    if (!cin || n <= 0 || p <= 0 || q <= 0 || p > INT_MAX / q) return 1;
 
     ofstream data("data.txt");
     data << n << endl;
