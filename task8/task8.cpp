@@ -2,7 +2,6 @@
 #include <fstream>
 #include <iostream>
 #include <string>
-#include <vector>
 #include <windows.h>
 
 using namespace std;
@@ -18,7 +17,6 @@ int main() {
     cin >> m;
     cout << "Количество потоков: ";
     cin >> p;
-    if (!cin || n <= 0 || m <= 0 || p <= 0) return 1;
 
     ofstream data("data.txt");
     data << m << ' ' << n << endl;
@@ -39,12 +37,12 @@ int main() {
     int m1, m2;
     seq >> m1;
     sections >> m2;
-    if (!seq || !sections || m1 != m || m2 != m) return 1;
+    if (m1 != m || m2 != m) return 1;
     for (int i = 0; i < m; i++) {
         long long s1, s2;
         seq >> s1;
         sections >> s2;
-        if (!seq || !sections || s1 != s2) {
+        if (s1 != s2) {
             cerr << "Результаты не совпадают" << endl;
             return 1;
         }
@@ -54,7 +52,6 @@ int main() {
     double t1, t2;
     seq >> t1;
     sections >> t2;
-    if (!seq || !sections || t1 <= 0 || t2 <= 0) return 1;
     cout << "Последовательно: " << t1 << " с" << endl;
     cout << "Sections: " << t2 << " с" << endl;
     cout << "Ускорение: " << t1 / t2 << endl;

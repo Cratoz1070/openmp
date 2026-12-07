@@ -463,7 +463,7 @@
             "label": "Build Task7 launcher",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","task7.cpp","-o","task7.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","task7.cpp","-o","task7.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -471,7 +471,7 @@
             "label": "Build Task7 seq",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -479,7 +479,7 @@
             "label": "Build Task7 red",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","red.cpp","-o","red.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","red.cpp","-o","red.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -487,7 +487,7 @@
             "label": "Build Task7 atomic",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","atomic.cpp","-o","atomic.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","atomic.cpp","-o","atomic.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -495,7 +495,7 @@
             "label": "Build Task7 critical",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","critical.cpp","-o","critical.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","critical.cpp","-o","critical.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -503,7 +503,7 @@
             "label": "Build Task7 lock",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","lock.cpp","-o","lock.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","lock.cpp","-o","lock.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -511,7 +511,7 @@
             "label": "Build Task7 exp",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
             "options": {"cwd": "${workspaceFolder}\\task7"},
             "problemMatcher": ["$gcc"]
         },
@@ -531,7 +531,7 @@
             "label": "Build Task8 launcher",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","task8.cpp","-o","task8.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","task8.cpp","-o","task8.exe"],
             "options": {"cwd": "${workspaceFolder}\\task8"},
             "problemMatcher": ["$gcc"]
         },
@@ -539,7 +539,7 @@
             "label": "Build Task8 seq",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","seq.cpp","-o","seq.exe"],
             "options": {"cwd": "${workspaceFolder}\\task8"},
             "problemMatcher": ["$gcc"]
         },
@@ -547,7 +547,7 @@
             "label": "Build Task8 sections",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","-fopenmp","sections.cpp","-o","sections.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","-fopenmp","sections.cpp","-o","sections.exe"],
             "options": {"cwd": "${workspaceFolder}\\task8"},
             "problemMatcher": ["$gcc"]
         },
@@ -555,7 +555,7 @@
             "label": "Build Task8 exp",
             "type": "process",
             "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
-            "args": ["-std=c++17","-O2","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
+            "args": ["-std=c++17","-O0","-g","-Wall","-Wextra","exp.cpp","-o","exp.exe"],
             "options": {"cwd": "${workspaceFolder}\\task8"},
             "problemMatcher": ["$gcc"]
         },

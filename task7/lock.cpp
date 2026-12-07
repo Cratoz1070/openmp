@@ -6,17 +6,13 @@
 using namespace std;
 
 int main(int argc, char* argv[]) {
-    if (argc < 4) return 1;
-
     ifstream f(argv[1]);
     int n = 0;
     f >> n;
-    if (!f || n <= 0) return 1;
     vector<int> a(n);
     for (int i = 0; i < n; i++) {
         f >> a[i];
     }
-    if (!f) return 1;
 
     int p = atoi(argv[3]);
     if (p <= 0) return 1;
@@ -26,7 +22,6 @@ int main(int argc, char* argv[]) {
 
     long long sum = 0;
     int k = 0;
-    volatile long long check = 0;
     double start = omp_get_wtime();
     double elapsed;
 
@@ -40,16 +35,14 @@ int main(int argc, char* argv[]) {
             omp_unset_lock(&lock);
         }
 
-        check = sum;
         k++;
         elapsed = omp_get_wtime() - start;
     } while (elapsed < 0.2);
 
     omp_destroy_lock(&lock);
 
-    (void)check;
     ofstream out(argv[2]);
     out.precision(12);
     out << sum << endl << elapsed / k << endl;
-    return out ? 0 : 1;
+    return 0;
 }

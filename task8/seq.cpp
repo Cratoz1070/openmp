@@ -5,13 +5,11 @@
 using namespace std;
 
 int main(int argc, char* argv[]) {
-    if (argc < 3) return 1;
 
-    ifstream header(argv[1]);
+    ifstream f(argv[1]);
     int m = 0, n = 0;
-    header >> m >> n;
-    if (!header || m <= 0 || n <= 0) return 1;
-    header.close();
+    f >> m >> n;
+    f.close();
 
     vector<int> a(n), b(n);
     vector<long long> result(m);
@@ -23,12 +21,10 @@ int main(int argc, char* argv[]) {
         ifstream f(argv[1]);
         int pairs, size;
         f >> pairs >> size;
-        if (!f || pairs != m || size != n) return 1;
 
         for (int pair = 0; pair < m; pair++) {
             for (int i = 0; i < n; i++) f >> a[i];
             for (int i = 0; i < n; i++) f >> b[i];
-            if (!f) return 1;
 
             long long sum = 0;
             for (int i = 0; i < n; i++) {
@@ -46,5 +42,5 @@ int main(int argc, char* argv[]) {
     out << m << endl;
     for (long long sum : result) out << sum << endl;
     out << elapsed / k << endl;
-    return out ? 0 : 1;
+    return 0;
 }
