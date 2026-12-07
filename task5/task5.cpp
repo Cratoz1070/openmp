@@ -16,7 +16,6 @@ int main() {
     cin >> p;
     cout << "Тип (1 - треугольная, 2 - ленточная): ";
     cin >> type;
-    if (!cin || n <= 0 || p <= 0 || (type != 1 && type != 2)) return 1;
 
     ofstream f("data.txt");
     f << n << ' ' << type << endl;
@@ -46,7 +45,6 @@ int main() {
         int result;
         double t;
         r >> result >> t;
-        if (!r || t <= 0) return 1;
         if (mode == "seq") {
             expected = result;
             base = t;
@@ -58,4 +56,5 @@ int main() {
         cout << mode << ": результат " << result << ", время " << t
              << " с, ускорение " << base / t << endl;
     }
+    return 0;
 }

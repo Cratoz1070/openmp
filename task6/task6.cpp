@@ -15,7 +15,6 @@ int main() {
     cin >> n;
     cout << "Количество потоков: ";
     cin >> p;
-    if (!cin || n <= 0 || p <= 0) return 1;
 
     string modes[] = {"seq", "static", "dynamic", "guided"};
     long long expected = 0;
@@ -29,7 +28,6 @@ int main() {
         long long sum;
         double t;
         f >> sum >> t;
-        if (!f || t <= 0) return 1;
         if (mode == "seq") {
             expected = sum;
             base = t;
